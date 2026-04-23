@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/api/client.ts","./src/components/app.tsx","./src/lib/signal-lite.ts","./src/lib/ws.ts","./src/types/index.ts"],"version":"5.9.3"}
